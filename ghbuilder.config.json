@@ -1,0 +1,11 @@
+{
+  "name": "পানের হিসাব",
+  "packageName": "com.ghbuilder.app_web",
+  "webDir": "web",
+  "themeColor": "#2563eb",
+  "externalLinks": "in_app",
+  "outputFormat": "apk",
+  "buildVariant": "release",
+  "encryptAssets": false,
+  "generator": "ghbuilder"
+}
